@@ -1,0 +1,23 @@
+[
+    {
+        "title":"LAB 7: Kanban Board",
+        "imgSrc": "projects/project.png",
+        "description":"A Kanban board project built with React and Vite to practice organizing tasks visually. Implemented interactive task management features and wrote tests using Jest.",
+        "technology":["React","Vite","Jest"],
+        "source":"https://github.com/mallem3Insaf/caw-labs/tree/e80a8c4cf5a97954b3501fd9b5cddc0097e7264c/kanban-board"
+    },
+    {
+        "title":"LAB 4",
+        "imgSrc": "projects/project.png",
+        "description":"A JavaScript project focused on unit testing with Jest, implementing and testing array and string utility functions. Demonstrates writing test cases, running automated tests, and ensuring code correctness and reliability.",
+        "technology":["JS","Jest","Node.js"],
+        "source":"https://github.com/mallem3Insaf/caw-labs/tree/e80a8c4cf5a97954b3501fd9b5cddc0097e7264c/lab4_jest"
+    },
+    {
+        "title":"LAB 5",
+        "imgSrc": "projects/project.png",
+        "description":"A React practice project with interactive buttons, counters, dynamic lists, forms, and styled divs, showcasing state management, event handling, and props.",
+        "technology":["React","JS"],
+        "source":"https://github.com/mallem3Insaf/caw-labs/tree/e80a8c4cf5a97954b3501fd9b5cddc0097e7264c/lab5_react"
+    }
+]

@@ -1,0 +1,26 @@
+[
+    {
+        "title": "HTML",
+        "imgSrc": "skills/html.png"
+    },
+       {
+        "title": "CSS",
+        "imgSrc": "skills/css.png"
+    },
+       {
+        "title": "React",
+        "imgSrc": "skills/react.png"
+    },
+     {
+        "title": "Node",
+        "imgSrc": "skills/node.png"
+    },
+       {
+        "title": "Django",
+        "imgSrc": "skills/django.png"
+    },
+     {
+        "title": "Python",
+        "imgSrc": "skills/python.png"
+    }
+]
